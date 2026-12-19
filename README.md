@@ -238,7 +238,7 @@ Try the following queries to evaluate the application's retrieval and response g
 
 ### 👩‍💻 Developed By
 
-**Jahnavi**
+** Revanth **
 
 *Hybrid Retrieval-Augmented Generation Assistant – Invest Telangana Global Summit 2026*
 
